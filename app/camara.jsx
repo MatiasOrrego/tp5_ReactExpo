@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { View, Text, Pressable, ActivityIndicator, Alert } from 'react-native';
-import { styles, colors } from './theme';
+import { styles, colors } from '../theme/theme';
 import { CameraView, useCameraPermissions } from 'expo-camera';
 import { useRouter, useLocalSearchParams } from 'expo-router';
 import { storeData } from '../utils/storage';
@@ -22,7 +22,7 @@ export default function Camara() {
             console.log('[useEffect] Requesting camera permission');
             requestPermission();
         }
-    }, [permission]);
+    }, [permission, requestPermission]);
 
     const handleTakePicture = async () => {
         console.log('[handleTakePicture] Taking picture...');

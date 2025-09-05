@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { View, Text, TextInput, Pressable, Alert } from 'react-native';
-import { styles, colors } from './theme';
+import { styles, colors } from '../theme/theme';
 import { useRouter } from 'expo-router';
 
 export default function CuilScreen() {

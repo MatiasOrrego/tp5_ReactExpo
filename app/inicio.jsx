@@ -1,12 +1,12 @@
 import { View, Text, Pressable } from 'react-native';
-import { styles } from './theme';
+import { styles } from '../theme/theme';
 import { useRouter } from 'expo-router';
 import { getData } from '../utils/storage';
 import { useEffect, useState } from 'react';
 
 export default function Inicio() {
     const router = useRouter();
-    const [hasRegisteredFace, setHasRegisteredFace] = useState(false);
+    const [, setHasRegisteredFace] = useState(false);
 
     useEffect(() => {
         checkFaceRegistration();
