@@ -1,0 +1,7 @@
+import { Link } from "expo-router";
+import { View, Text, Pressable } from "react-native";
+import { Redirect } from "expo-router";
+
+export default function Index() {
+    return <Redirect href="/inicio" />;
+}
